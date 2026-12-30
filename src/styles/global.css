@@ -8,8 +8,8 @@
   --color-accent: #00ff88;
   --color-accent-dim: rgba(0, 255, 136, 0.15);
   --color-text: #e2e2e2;
-  --color-text-muted: #777777;
-  --color-text-subtle: #444444;
+  --color-text-muted: #a0a0a0;
+  --color-text-subtle: #858585;
 
   --cat-detection: #00ff88;
   --cat-compliance: #fb923c;
@@ -34,7 +34,7 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--nav-height) + 1.5rem);
   /* Prevent any element from ever causing horizontal scroll on the page */
-  overflow-x: hidden;
+  overflow-x: clip; /* not hidden: that breaks position: sticky */
 }
 
 body {
@@ -44,7 +44,7 @@ body {
   font-size: 1rem;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip; /* not hidden: that breaks position: sticky */
 }
 
 a {

@@ -123,7 +123,7 @@ const shareUrl = `https://blog.slytech.us/blog/${entry.slug}`;
     padding-bottom: 5rem;
     align-items: start;
     /* Prevent grid from blowing past viewport */
-    overflow-x: hidden;
+    overflow-x: clip; /* not hidden: that breaks the sticky contents list */
     min-width: 0;
   }
 
@@ -132,6 +132,9 @@ const shareUrl = `https://blog.slytech.us/blog/${entry.slug}`;
     position: sticky;
     top: calc(var(--nav-height) + 1.5rem);
     min-width: 0;
+    /* Long lists scroll inside the sidebar instead of running off screen */
+    max-height: calc(100vh - var(--nav-height) - 3rem);
+    overflow-y: auto;
   }
 
   .post-article {
@@ -318,6 +321,8 @@ const shareUrl = `https://blog.slytech.us/blog/${entry.slug}`;
     }
     .toc-sidebar {
       position: static;
+      max-height: none;
+      overflow-y: visible;
       order: -1;
     }
     .toc-inner {
@@ -369,8 +374,17 @@ const shareUrl = `https://blog.slytech.us/blog/${entry.slug}`;
         entries.forEach(entry => {
           if (entry.isIntersecting) {
             tocLinks.forEach(l => l.classList.remove('active'));
-            const active = document.querySelector(`.toc-link[data-slug="${entry.target.id}"]`);
+            const active = document.querySelector<HTMLElement>(`.toc-link[data-slug="${entry.target.id}"]`);
             active?.classList.add('active');
+            // Keep the current section visible when the list is taller than the screen
+            const toc = document.getElementById('toc');
+            if (toc && active) {
+              const t = toc.getBoundingClientRect();
+              const l = active.getBoundingClientRect();
+              if (l.top < t.top || l.bottom > t.bottom) {
+                toc.scrollTop += l.top - t.top - toc.clientHeight / 2;
+              }
+            }
           }
         });
       },
