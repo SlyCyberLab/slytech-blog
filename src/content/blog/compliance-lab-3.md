@@ -19,7 +19,7 @@ NIST CSF 2.0 shows up on more job descriptions than almost any other framework r
 
 
 
-The lab is still the same five-VM environment on Citadel. pfSense segmenting four zones, Wazuh collecting logs from four agents, dc01 running Active Directory, linux-endpoint as the OpenSCAP compliance target, and kali-attack as the threat simulation machine. If you're jumping in here, [Part 1](https://blog.slytech.us/compliance-lab-1/) covers the infrastructure and [Part 2](https://blog.slytech.us/compliance-lab-2/) covers the ISO 27001 work.
+The lab is still the same five-VM environment on Citadel. pfSense segmenting four zones, Wazuh collecting logs from four agents, dc01 running Active Directory, linux-endpoint as the OpenSCAP compliance target, and kali-attack as the threat simulation machine. If you're jumping in here, [Part 1](https://blog.slytech.us/blog/compliance-lab-1/) covers the infrastructure and [Part 2](https://blog.slytech.us/blog/compliance-lab-2/) covers the ISO 27001 work.
 
 Here's how each NIST CSF 2.0 function maps to the lab:
 

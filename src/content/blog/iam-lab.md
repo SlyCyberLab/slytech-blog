@@ -206,6 +206,6 @@ Share permissions wide open, NTFS explicit. The share is the door. NTFS is the l
 
 ## Wrapping up
 
-All scripts and runbooks for this lab are published on GitHub at [github.com/SlyCyberLab/iam-homelab](https://github.com/SlyCyberLab/IAMLab). The repo includes the three PowerShell scripts, written runbooks for each scenario, and the GPO HTML reports. If you're building something similar or want to adapt any of the scripts for your own domain, everything is there.
+All scripts and runbooks for this lab are published on GitHub at [github.com/SlyCyberLab/IAMLab](https://github.com/SlyCyberLab/IAMLab). The repo includes the three PowerShell scripts, written runbooks for each scenario, and the GPO HTML reports. If you're building something similar or want to adapt any of the scripts for your own domain, everything is there.
 
 The lab covers what IAM looks like operationally: structured provisioning, clean offboarding, documented access reviews, and policy enforcement that's tied to group membership rather than manual configuration. The kind of work that mostly happens in the background and only gets noticed when something goes wrong.

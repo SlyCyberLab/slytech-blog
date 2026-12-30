@@ -166,4 +166,4 @@ None of this required enterprise tooling. All of it runs on a single Proxmox nod
 
 ## What's Next
 
-[Part 3](https://blog.slytech.us/compliance-lab-3/) maps this same lab to NIST CSF 2.0, covering all six functions: GOVERN, IDENTIFY, PROTECT, DETECT, RESPOND, and RECOVER. The RECOVER function is where the Proxmox Backup Server setup finally gets its moment, showing how snapshot and backup strategy maps to a formal recovery control.
+[Part 3](https://blog.slytech.us/blog/compliance-lab-3/) maps this same lab to NIST CSF 2.0, covering all six functions: GOVERN, IDENTIFY, PROTECT, DETECT, RESPOND, and RECOVER. The RECOVER function is where the Proxmox Backup Server setup finally gets its moment, showing how snapshot and backup strategy maps to a formal recovery control.
